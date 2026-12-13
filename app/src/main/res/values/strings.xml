@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Викторина ПДД</string>
+    <string name="title_select_mode">Выберите режим</string>
+    <string name="title_name_mode">Погдотовься к экзамена в ПДД</string>
+    <string name="btn_category_mode">Знаки по категориям</string>
+    <string name="btn_roulette_mode">Рулетка</string>
+    <string name="btn_timed_mode">На время</string>
+    <string name="btn_author">Об авторе</string>
+    <string name="title_select_category">Выберите категорию</string>
+    <string name="btn_warning">Предупреждающие знаки</string>
+    <string name="btn_prohibition">Запрещающие знаки</string>
+    <string name="btn_special">Знаки особых предписаний</string>
+    <string name="title_roulette">Рулетка</string>
+    <string name="roulette_hint">Нажмите «Крутить», чтобы выбрать знак</string>
+    <string name="btn_spin">Крутить</string>
+    <string name="score_format">Счёт: %1$d</string>
+    <string name="title_timed">Викторина на время</string>
+    <string name="author_info">Индивидуальный проект на тему «Викторина ПДД» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Жабунин А.А. группы 407-ИС-23. Руководитель проекта Кусков Ф.В.</string>
+    <string name="btn_back">Назад</string>
+    <string name="result_correct">Верно!</string>
+    <string name="result_wrong">Неверно. Правильный ответ: %1$s</string>
+    <string name="result_finish">Викторина завершена!\nВаш результат: %1$d из %2$d</string>
+    <string name="result_time_finish">Время вышло!\nВаш результат: %1$d</string>
+    <string name="btn_next">Далее</string>
+    <string name="btn_restart">Заново</string>
+    <string name="timer_format">Осталось: %1$d сек</string>
+    <string name="btn_reset_score">Сбросить счет</string>
+</resources>
